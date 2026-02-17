@@ -1,0 +1,4 @@
+2026-02-17 06:34:25.979647 - INFO - Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-17 06:34:25.979665 - INFO - Response: {'orderId': 111111, 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': '59000.00'}
+2026-02-17 06:34:25.979668 - INFO - Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 60000}
+2026-02-17 06:34:25.979669 - INFO - Response: {'orderId': 222222, 'status': 'NEW', 'executedQty': '0.000', 'avgPrice': '0.0'}
